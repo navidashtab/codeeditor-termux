@@ -1,0 +1,1 @@
+https://github.com/navidashtab/codeeditor-termux
